@@ -12,6 +12,15 @@ const courses = [
     category: "Web Development",
     description:
       "A comprehensive journey from frontend basics to backend mastery. Learn to build dynamic, database-driven applications using modern frameworks like React and Node.js.",
+    descriptionTwo: [
+      "HTML, CSS & JavaScript Fundamentals",
+      "Build Responsive Websites",
+      "Frontend & Backend Basics",
+      "Work with Databases",
+      "Deploy Websites to the Internet",
+    ],
+    courseDescription:
+      "Master modern frontend and backend technologies to build dynamic, full-stack web applications. Learn how to create responsive interfaces, connect APIs, and deploy real-world projects with confidence.",
   },
   {
     id: "2",
@@ -26,6 +35,15 @@ const courses = [
     category: "Data Science",
     description:
       "Move beyond theory and start building intelligent systems. Gain hands-on experience with regression, classification, and clustering algorithms using real-world datasets.",
+    descriptionTwo: [
+      "Understand Machine Learning Basics",
+      "Work with Real Datasets",
+      "Train & Test ML Models",
+      "Use Python Libraries (Scikit-learn, Pandas)",
+      "Build Simple AI Projects",
+    ],
+    courseDescription:
+      "Learn how to analyze data, build predictive models, and extract meaningful insights. Work with real datasets and practical tools used in modern data-driven industries.",
   },
   {
     id: "3",
@@ -40,6 +58,15 @@ const courses = [
     category: "Design",
     description:
       "Step into the world of user-centered design. Learn to create high-fidelity prototypes, conduct user research, and build beautiful, functional interfaces using industry-standard tools like Figma.",
+    descriptionTwo: [
+      "Design Principles & Color Theory",
+      "Wireframing & Prototyping",
+      "User Research Basics",
+      "Figma & Design Tools",
+      "Creating User-Friendly Interfaces",
+    ],
+    courseDescription:
+      "Design intuitive and visually engaging digital experiences. Master user research, wireframing, and prototyping using industry-standard design tools.",
   },
   {
     id: "4",
@@ -54,6 +81,15 @@ const courses = [
     category: "Cloud Computing",
     description:
       "Learn how modern companies deploy and scale applications in the cloud. Build resilient infrastructure, automate deployments, and understand cost-efficient architecture.",
+    descriptionTwo: [
+      "AWS Core Services (EC2, S3, RDS)",
+      "CI/CD Pipelines",
+      "Docker & Containers",
+      "Infrastructure Basics",
+      "Cloud Deployment Strategies",
+    ],
+    courseDescription:
+      "Understand how modern applications are deployed and scaled in the cloud. Learn infrastructure management, automation, and secure cloud architecture.",
   },
   {
     id: "5",
@@ -68,6 +104,15 @@ const courses = [
     category: "Mobile Development",
     description:
       "Build high-performance, cross-platform applications for iOS and Android using a single codebase. Master the Flutter framework, Dart programming, and reactive UI design patterns.",
+    descriptionTwo: [
+      "Mobile App Fundamentals",
+      "Android / iOS Basics",
+      "UI Design for Mobile",
+      "App Testing & Debugging",
+      "Publish Apps to App Stores",
+    ],
+    courseDescription:
+      "Build high-performance mobile applications for iOS and Android using a single codebase. Learn modern UI development and real-world deployment strategies.",
   },
   {
     id: "6",
@@ -82,6 +127,15 @@ const courses = [
     category: "Security",
     description:
       "Protect digital assets by thinking like a hacker. Learn to identify vulnerabilities, implement defensive strategies, and ensure data integrity across modern network infrastructures.",
+    descriptionTwo: [
+      "Cybersecurity Fundamentals",
+      "Network Security Basics",
+      "Identify System Vulnerabilities",
+      "Defensive Security Strategies",
+      "Threat & Risk Management",
+    ],
+    courseDescription:
+      "Protect systems and networks from modern cyber threats. Learn vulnerability detection, ethical hacking fundamentals, and security best practices.",
   },
   {
     id: "7",
@@ -96,6 +150,15 @@ const courses = [
     category: "Data Science",
     description:
       "Transform raw data into meaningful insights. Master Python libraries like Pandas and NumPy to analyze trends, visualize patterns, and drive data-informed decision making.",
+    descriptionTwo: [
+      "Python for Data Analysis",
+      "Working with Pandas & NumPy",
+      "Data Visualization with Matplotlib",
+      "Real-World Data Projects",
+      "Business Insights from Data",
+    ],
+    courseDescription:
+      "Transform raw data into actionable insights using Python and analytics tools. Learn to visualize trends and support smart decision-making.",
   },
   {
     id: "8",
@@ -110,6 +173,15 @@ const courses = [
     category: "Blockchain",
     description:
       "Explore the future of decentralized finance. Understand smart contracts, ledger security, and how blockchain technology is revolutionizing the global financial landscape.",
+    descriptionTwo: [
+      "Blockchain Fundamentals",
+      "How Cryptocurrencies Work",
+      "Smart Contracts Basics",
+      "Web3 Introduction",
+      "Real-World Blockchain Use Cases",
+    ],
+    courseDescription:
+      "Explore decentralized systems and smart contracts powering modern fintech solutions. Understand how blockchain technology is reshaping digital finance.",
   },
 ];
 
